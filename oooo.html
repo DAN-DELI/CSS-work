@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio de Selectores</title>
+  <style>
+    /* Estilo para todos los párrafos dentro de un div */
+    div {
+      color: blue;
+    }
+
+    div>p {
+      font-weight: bold;
+    }
+
+    /* Párrafo hermano adyacente a un h2 */
+    h2+p {
+      font-weight: bold;
+    }
+
+    /* Todos los párrafos hermanos posteriores a un h2 */
+
+    h2~p {
+      font-style: italic;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div>
+    <p>Párrafo dentro del div.</p>
+    <section>
+      <p>parrafo dentro de la seccion</p>
+    </section>
+  </div>
+
+  <h2>Titulo</h2>
+  <p>parrafoo hermano adyacente</p>
+  <p>parrafo hermano general</p>
+</body>
+
+</html>
