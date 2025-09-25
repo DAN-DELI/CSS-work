@@ -18,21 +18,16 @@ h1 {
 }
 
 .fila {
-  overflow: hidden; 
+  display: flex;
+  gap: 4%;
   margin-bottom: 20px;
 }
 
 .caja {
-  width: 48%;
-  float: left;
-  margin-right: 4%;
+  flex: 1;
   padding: 15px;
   border: 2px dashed #888;
   background-color: #e0f7fa;
-}
-
-.caja:last-child {
-  margin-right: 0;
 }
 
 .caja-interna {
@@ -64,21 +59,26 @@ h1 {
   color: #333;
 }
 
+.navegacion ul {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
 .navegacion ul > li {
   background-color: #e3f2fd;
   padding: 10px;
-  margin-bottom: 5px;
   border: 1px solid #90caf9;
 }
 
 .navegacion p + li {
-  background-color: #bbdefb; 
+  background-color: #bbdefb;
   /* Segunda y tercera opción se ven diferentes */
 }
 
 .navegacion p ~ li {
   font-style: italic;
-  margin-right: 35px;
+  padding-left: 35px;
   list-style: none;
 }
 
@@ -90,6 +90,9 @@ h1 {
 
 /* Tarjeta de perfil PUNTO 4 */
 .perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   width: 300px;
   border: 2px solid #ccc;
   border-radius: 8px;
@@ -113,12 +116,15 @@ h1 {
 }
 
 .perfil p ~ ul {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
   margin-top: 10px;
-  padding-left: 20px;
+  padding-left: 0;
+  align-self: flex-start;
 }
 
 .perfil ul > li {
-  margin-bottom: 5px;
 }
 
 .perfil ul li + li {
