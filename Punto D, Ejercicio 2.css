@@ -286,4 +286,61 @@ h1 {
   transform: scale(1.05);
 }
 
+/* Media queries para responsividad */
+@media (max-width: 767px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .container {
+    width: 95%;
+    padding: 10px;
+  }
+
+  .container__row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .box {
+    padding: 10px;
+  }
+
+  .navigation h2 {
+    font-size: 20px;
+  }
+
+  .profile {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .profile img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile h2 {
+    font-size: 20px;
+  }
+
+  .contact {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .contact h2 {
+    font-size: 20px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 14px;
+  }
+
+  .contact__submit {
+    font-size: 14px;
+  }
+}
+
 
