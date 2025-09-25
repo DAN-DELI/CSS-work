@@ -109,6 +109,7 @@ h1 {
   border: 1px solid #90caf9;
   border-radius: 5px;
   transition: background-color 0.3s ease, transform 0.3s ease;
+  text-align: center;
 }
 
 .navigation__menu > li:hover {
@@ -188,7 +189,7 @@ h1 {
   gap: 8px;
   margin-top: 15px;
   padding-left: 0;
-  align-self: flex-start;
+  align-self: center;
   list-style: none;
 }
 
@@ -197,6 +198,7 @@ h1 {
   padding: 8px 12px;
   border-radius: 5px;
   transition: background-color 0.3s ease;
+  text-align: center;
 }
 
 .profile ul > li:hover {
