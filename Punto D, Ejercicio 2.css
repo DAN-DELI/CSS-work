@@ -14,7 +14,8 @@ h1 {
     text-align: center;
     margin-bottom: 20px;
     color: #fff;
-    font-family: 'Courier New', monospace;
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
 }
 
