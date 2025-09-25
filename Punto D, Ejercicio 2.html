@@ -49,6 +49,34 @@
   </ul>
 </div>
 
-  
+<!-- Sección de contacto -->
+<div class="contact">
+  <h2>Contacto</h2>
+  <form class="contact__form">
+    <div class="form-group">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+    </div>
+    <div class="form-group">
+      <label for="apellido">Apellido:</label>
+      <input type="text" id="apellido" name="apellido" required>
+    </div>
+    <div class="form-group">
+      <label for="edad">Edad:</label>
+      <input type="number" id="edad" name="edad" min="1" max="120" required>
+    </div>
+    <div class="form-group">
+      <label for="cargo">Cargo:</label>
+      <input type="text" id="cargo" name="cargo" required>
+    </div>
+    <div class="form-group">
+      <label for="sugerencia">Sugerencia:</label>
+      <textarea id="sugerencia" name="sugerencia" rows="4" required></textarea>
+    </div>
+    <button type="submit" class="contact__submit">Enviar</button>
+  </form>
+</div>
+
+
 </body>
 </html>
